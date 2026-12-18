@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wakapuaka Design | Mechanical engineering and design, Nelson</title>
+<meta name="description" content="Wakapuaka Design provides mechanical engineering and design services to industrial and commercial clients, from Nelson, New Zealand.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/WDL_Icon_FullColour.svg" type="image/svg+xml">
+<style>
+  :root {
+    --navy: #14213D;
+    --brass: #B08D57;
+    --steel: #5B6B73;
+    --paper: #F4F1EA;
+    --white: #FFFFFF;
+    --line: #DCD7CC;
+    --max: 1080px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--navy);
+    background: var(--paper);
+    line-height: 1.6;
+    font-size: 17px;
+  }
+  a { color: var(--navy); }
+  .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+  /* Header */
+  header { background: var(--paper); border-bottom: 1px solid var(--line); }
+  .head { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding-top: 18px; padding-bottom: 18px; }
+  .logo img { display: block; height: 44px; width: auto; }
+  nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 28px; }
+  nav a { text-decoration: none; font-size: 15px; color: var(--steel); }
+  nav a:hover, nav a:focus { color: var(--navy); text-decoration: underline; text-underline-offset: 4px; }
+
+  /* Hero */
+  .hero { background: var(--navy); color: var(--paper); position: relative; overflow: hidden; }
+  .hero .wrap { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 48px; padding-top: 88px; padding-bottom: 88px; }
+  .kicker { margin: 0 0 14px; font-size: 14px; letter-spacing: .12em; text-transform: uppercase; color: var(--brass); font-weight: 700; }
+  h1 { margin: 0 0 20px; font-size: 46px; line-height: 1.15; font-weight: 700; max-width: 18ch; }
+  .hero p.lead { margin: 0 0 32px; font-size: 19px; color: #D9DCE3; max-width: 52ch; }
+  .datum { width: 72px; height: 6px; background: var(--brass); margin: 0 0 24px; }
+  .btn { display: inline-block; padding: 12px 22px; background: var(--brass); color: var(--navy); text-decoration: none; font-weight: 700; font-size: 16px; }
+  .btn:hover, .btn:focus { background: #C29E68; }
+  .hero-mark { width: 220px; height: 220px; display: block; }
+
+  /* Sections */
+  section { padding: 72px 0; scroll-margin-top: 16px; }
+  section.alt { background: var(--white); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .label { margin: 0 0 10px; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--steel); font-weight: 700; }
+  h2 { margin: 0 0 8px; font-size: 32px; line-height: 1.2; }
+  h2 + .datum { margin-top: 16px; }
+  .section-head { margin-bottom: 36px; }
+
+  /* About */
+  .about-grid { display: grid; grid-template-columns: 280px 1fr; gap: 48px; }
+  .about-grid p { margin: 0 0 16px; max-width: 62ch; }
+  .about-grid p:last-child { margin-bottom: 0; }
+
+  /* Services */
+  .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .card { background: var(--paper); border-top: 4px solid var(--navy); padding: 24px 20px 22px; }
+  .card:nth-child(even) { border-top-color: var(--brass); }
+  .card .num { font-size: 13px; font-weight: 700; color: var(--steel); letter-spacing: .1em; }
+  .card h3 { margin: 10px 0 8px; font-size: 19px; line-height: 1.3; }
+  .card p { margin: 0; font-size: 15px; color: #3E4A5A; }
+
+  /* Sectors */
+  .sectors { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px 12px; margin: 28px 0 0; padding: 0; list-style: none; }
+  .sectors li { font-size: 15px; color: var(--navy); border: 1px solid var(--line); background: var(--white); padding: 4px 12px; }
+  .sectors li.lead-in { border: 0; background: none; padding: 4px 4px 4px 0; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--steel); font-weight: 700; }
+
+  /* Contact */
+  .contact { background: var(--navy); color: var(--paper); }
+  .contact .label { color: #A9B1BF; }
+  .contact h2 { color: var(--paper); }
+  .contact-grid { display: grid; grid-template-columns: 280px 1fr; gap: 48px; }
+  .contact p { color: #D9DCE3; margin: 0 0 24px; max-width: 50ch; }
+  dl.details { margin: 0; display: grid; grid-template-columns: 110px 1fr; row-gap: 12px; }
+  dl.details dt { color: #A9B1BF; font-size: 15px; }
+  dl.details dd { margin: 0; }
+  dl.details a { color: var(--paper); text-decoration: none; border-bottom: 1px solid rgba(176,141,87,.7); }
+  dl.details a:hover, dl.details a:focus { border-bottom-color: var(--brass); }
+
+  /* Footer */
+  footer { background: #0E1830; color: #A9B1BF; font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 22px; padding-bottom: 22px; border-top: 3px solid var(--brass); }
+  footer a { color: #A9B1BF; }
+
+  @media (max-width: 900px) {
+    .cards { grid-template-columns: repeat(2, 1fr); }
+    .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 8px; }
+    .hero .wrap { grid-template-columns: 1fr auto; gap: 32px; }
+    .hero-mark { width: 150px; height: 150px; }
+    h1 { font-size: 38px; }
+  }
+  @media (max-width: 640px) {
+    body { font-size: 16px; }
+    .wrap { padding: 0 20px; }
+    .head { flex-direction: column; align-items: flex-start; gap: 12px; padding-top: 16px; padding-bottom: 14px; }
+    .logo img { height: 38px; }
+    nav ul { gap: 20px; }
+    nav a { font-size: 15px; }
+    .hero .wrap { grid-template-columns: 1fr; padding-top: 48px; padding-bottom: 52px; }
+    .hero-mark { display: none; }
+    h1 { font-size: 32px; }
+    .hero p.lead { font-size: 17px; }
+    section { padding: 52px 0; }
+    h2 { font-size: 27px; }
+    .cards { grid-template-columns: 1fr; }
+    dl.details { grid-template-columns: 84px 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap head">
+    <a class="logo" href="#top" aria-label="Wakapuaka Design, home">
+      <img src="assets/WDL_Logo_Horizontal_FullColour.svg" alt="Wakapuaka Design">
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="kicker">Mechanical engineering &amp; design · Nelson, NZ</p>
+        <h1>Mechanical engineering and design for industrial and commercial clients.</h1>
+        <div class="datum"></div>
+        <p class="lead">Machinery and equipment design, engineering drawings and detailing, and support for engineering teams, including compliance work with certifying engineers.</p>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+      <img class="hero-mark" src="assets/WDL_Icon_Reversed.svg" alt="" aria-hidden="true">
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="section-head">
+        <p class="label">About</p>
+        <h2>Wakapuaka Design</h2>
+        <div class="datum"></div>
+      </div>
+      <div>
+        <p>Wakapuaka Design provides mechanical engineering and design services to industrial and commercial clients, from Nelson, New Zealand.</p>
+        <p>Our work ranges from machinery and equipment design and detailing through to helping engineering teams set up their systems and ways of working. We work with certifying engineers where compliance is needed.</p>
+        <ul class="sectors" aria-label="Sectors">
+          <li class="lead-in">Sectors</li>
+          <li>Forestry</li>
+          <li>Construction &amp; earthmoving</li>
+          <li>Heavy vehicles</li>
+          <li>Oil &amp; gas</li>
+          <li>Light industrial machinery</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="label">Services</p>
+        <h2>What we do</h2>
+        <div class="datum"></div>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <span class="num">01</span>
+          <h3>Mechanical engineering &amp; design</h3>
+          <p>Mechanical engineering and design for industrial and commercial clients, from concept through to detailed 3D design in SolidWorks.</p>
+        </div>
+        <div class="card">
+          <span class="num">02</span>
+          <h3>Machinery &amp; equipment design</h3>
+          <p>Design of forestry ROPS cabs, construction and earthmoving diesel tanks, and other light industrial machinery.</p>
+        </div>
+        <div class="card">
+          <span class="num">03</span>
+          <h3>Detailing &amp; compliance</h3>
+          <p>Engineering drawings and detailing, including pressure vessel detailing, working with certifying engineers for compliance.</p>
+        </div>
+        <div class="card">
+          <span class="num">04</span>
+          <h3>Engineering team &amp; process support</h3>
+          <p>Helping engineering teams structure how they work: SolidWorks PDM, design workflows and leadership capability.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Selected work: removed in rev 3 (no projects to show yet). Add a work section, and testimonials if wanted, here as work comes through. Remember to add the "Work" nav link back. -->
+
+  <section id="contact" class="contact">
+    <div class="wrap contact-grid">
+      <div class="section-head">
+        <p class="label">Contact</p>
+        <h2>Get in touch</h2>
+        <div class="datum"></div>
+      </div>
+      <div>
+        <p>Have a project or a design enquiry? Get in touch and we'll have an initial chat.</p>
+        <dl class="details">
+          <dt>Location</dt><dd>Nelson, New Zealand</dd>
+          <dt>Email</dt><dd><a href="mailto:riki@wakapuakadesign.nz">riki@wakapuakadesign.nz</a></dd>
+          <dt>Phone</dt><dd><a href="tel:+64273442374">+64 27 344 2374</a></dd>
+          <dt>Web</dt><dd>wakapuakadesign.nz</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Wakapuaka Design Limited · NZBN 9429050283316</span>
+    <span>Nelson, New Zealand</span>
+  </div>
+</footer>
+
+</body>
+</html>
